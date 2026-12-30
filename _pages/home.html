@@ -1,0 +1,18 @@
+---
+permalink: /
+layout: none
+title: Direito à Sombra
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script>
+      const storageKey = "lang";
+      const lang = localStorage.getItem(storageKey) || "en";
+      const dest = `/${lang}`;
+      localStorage.setItem(storageKey, lang);
+      window.location.replace(dest);
+    </script>
+  </head>
+</html>

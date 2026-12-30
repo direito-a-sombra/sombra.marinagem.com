@@ -15,7 +15,15 @@ function sizeNavText() {
   }
 }
 
+function storeLang() {
+  localStorage.setItem(
+    "lang",
+    window.location.href.toLowerCase().includes("/pt") ? "pt" : "en"
+  );
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  storeLang();
   // —— Slider (single-page panels) ——
   const page = document.getElementById("page");
   const panels = page && page.classList.contains("slider-page")

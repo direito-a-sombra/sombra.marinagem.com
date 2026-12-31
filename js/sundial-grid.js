@@ -246,7 +246,7 @@ async function renderGrid() {
   }
 }
 
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener("activate:1", () => {
   // Initial colors
   const styles = window.getComputedStyle(elSundialGrid);
   elColorL.value = styles.getPropertyValue("--color-light");

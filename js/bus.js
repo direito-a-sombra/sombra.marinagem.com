@@ -240,7 +240,7 @@ function loadImages(stops) {
   });
 }
 
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("activate:2", () => {
   Promise.all([
     fetchJson(STOPS_URL),
     fetchJson(BOXES_URL),

@@ -4,6 +4,7 @@
 <html lang="en">
   <head>
     {% include head.html %}
+    <script src="{{ 'js/main.js' | relative_url }}"></script>
   </head>
   <body class="slider-body">
     {% include top-nav.html %}
@@ -11,6 +12,5 @@
     <div id="page" class="slider-page">
       {% include home_panels.html %}
     </div>
-    <script src="{{ 'js/main.js' | relative_url }}"></script>
   </body>
 </html>

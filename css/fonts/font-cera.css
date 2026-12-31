@@ -2,82 +2,94 @@
   font-family: Cera;
   font-weight: 100;
   font-style: normal;
-  src: url(../../assets/fonts/Cera/Cera-Thin.ttf);
+  src: url(../../assets/fonts/Cera/Cera-Thin.woff2) format(woff2);
+  font-display: swap;
 }
 
 @font-face {
   font-family: Cera;
   font-weight: 100;
   font-style: italic;
-  src: url(../../assets/fonts/Cera/Cera-ThinItalic.ttf);
+  src: url(../../assets/fonts/Cera/Cera-ThinItalic.woff2) format(woff2);
+  font-display: swap;
 }
 
 @font-face {
   font-family: Cera;
   font-weight: 300;
   font-style: normal;
-  src: url(../../assets/fonts/Cera/Cera-Light.ttf);
+  src: url(../../assets/fonts/Cera/Cera-Light.woff2) format(woff2);
+  font-display: swap;
 }
 
 @font-face {
   font-family: Cera;
   font-weight: 300;
   font-style: italic;
-  src: url(../../assets/fonts/Cera/Cera-LightItalic.ttf);
+  src: url(../../assets/fonts/Cera/Cera-LightItalic.woff2) format(woff2);
+  font-display: swap;
 }
 
 @font-face {
   font-family: Cera;
   font-weight: 400;
   font-style: normal;
-  src: url(../../assets/fonts/Cera/Cera-Regular.ttf);
+  src: url(../../assets/fonts/Cera/Cera-Regular.woff2) format(woff2);
+  font-display: swap;
 }
 
 @font-face {
   font-family: Cera;
   font-weight: 400;
   font-style: italic;
-  src: url(../../assets/fonts/Cera/Cera-RegularItalic.ttf);
+  src: url(../../assets/fonts/Cera/Cera-RegularItalic.woff2) format(woff2);
+  font-display: swap;
 }
 
 @font-face {
   font-family: Cera;
   font-weight: 500;
   font-style: normal;
-  src: url(../../assets/fonts/Cera/Cera-Medium.ttf);
+  src: url(../../assets/fonts/Cera/Cera-Medium.woff2) format(woff2);
+  font-display: swap;
 }
 
 @font-face {
   font-family: Cera;
   font-weight: 500;
   font-style: italic;
-  src: url(../../assets/fonts/Cera/Cera-MediumItalic.ttf);
+  src: url(../../assets/fonts/Cera/Cera-MediumItalic.woff2) format(woff2);
+  font-display: swap;
 }
 
 @font-face {
   font-family: Cera;
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
-  src: url(../../assets/fonts/Cera/Cera-Bold.ttf);
+  src: url(../../assets/fonts/Cera/Cera-Bold.woff2) format(woff2);
+  font-display: block;
 }
 
 @font-face {
   font-family: Cera;
-  font-weight: 700;
+  font-weight: 600;
   font-style: italic;
-  src: url(../../assets/fonts/Cera/Cera-BoldItalic.ttf);
+  src: url(../../assets/fonts/Cera/Cera-BoldItalic.woff2) format(woff2);
+  font-display: block;
 }
 
 @font-face {
   font-family: Cera;
-  font-weight: 900;
+  font-weight: 800;
   font-style: normal;
-  src: url(../../assets/fonts/Cera/Cera-Black.ttf);
+  src: url(../../assets/fonts/Cera/Cera-Black.woff2) format(woff2);
+  font-display: block;
 }
 
 @font-face {
   font-family: Cera;
-  font-weight: 900;
+  font-weight: 800;
   font-style: italic;
-  src: url(../../assets/fonts/Cera/Cera-BlackItalic.ttf);
+  src: url(../../assets/fonts/Cera/Cera-BlackItalic.woff2) format(woff2);
+  font-display: block;
 }

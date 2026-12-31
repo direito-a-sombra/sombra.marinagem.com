@@ -24,7 +24,6 @@ function storeLang() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  storeLang();
   // —— Slider (single-page panels) ——
   const page = document.getElementById("page");
   const panels = page && page.classList.contains("slider-page")
@@ -43,6 +42,13 @@ document.addEventListener("DOMContentLoaded", () => {
   let activeKey = "home";
   let lock = false;
   const duration = 250;
+  const activatedPanels = new Set();
+
+  const activatePanel = (idx) => {
+    if (activatedPanels.has(idx)) return;
+    activatedPanels.add(idx);
+    document.dispatchEvent(new CustomEvent(`activate:${idx}`));
+  }
 
   const setNavActive = (index) => {
     panelLinks.forEach((link, i) => {
@@ -88,6 +94,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const next = Math.max(0, Math.min(index, panels.length - 1));
     lock = true;
     active = next;
+    activatePanel(active);
     page.style.transform = `translateX(-${active * 100}vw)`;
     window.location.hash = active > 0 ? `/${idx2key[active]}` : "";
     setNavActive(active);
@@ -132,6 +139,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   setNavActive(0);
   sizeNavText();
+  storeLang();
 
   // —— Shade text (home panel highlights) ——
   const text = document.getElementById("shade-text");

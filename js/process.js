@@ -97,14 +97,12 @@ function loadProcessImages(images) {
   });
 }
 
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("activate:7", () => {
   Promise.all([
     fetchJson(SUBTITLES_URL),
   ]).then(data => {
-
     const shuffled = data[0].toSorted(() => 0.5 - Math.random());
     Object.assign(images, shuffled);
-
     loadProcessImages(images);
   });
 });

@@ -13,6 +13,7 @@ function sizeNavText() {
     textFrameText.style["font-size"] = `calc(${fontSize} * 0.95)`;
     fontSize = textFrameTextStyles.getPropertyValue("font-size");
   }
+  textFrameText.style["opacity"] = "1";
 }
 
 function storeLang() {

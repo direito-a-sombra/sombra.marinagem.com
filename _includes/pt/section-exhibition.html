@@ -29,14 +29,14 @@
 
     <div class="sub-section-image">
       <div class="image-container">
-        <img src="{{ 'assets/images/headers/exhibition.jpg' | relative_url }}"/>
+        <img loading="lazy" src="{{ 'assets/images/headers/exhibition.jpg' | relative_url }}"/>
       </div>
     </div>
   </div>
 
   <div class="sub-section">
     <div class="wide-image-container">
-      <img src="{{ 'assets/images/exhibition/paintings.jpg' | relative_url }}" />
+      <img loading="lazy" src="{{ 'assets/images/exhibition/paintings.jpg' | relative_url }}" />
     </div>
   </div>
 
@@ -53,7 +53,7 @@
 
   <div class="sub-section">
     <div class="wide-image-container">
-      <img src="{{ 'assets/images/exhibition/drawings.jpg' | relative_url }}" />
+      <img loading="lazy" src="{{ 'assets/images/exhibition/drawings.jpg' | relative_url }}" />
     </div>
   </div>
 
@@ -69,7 +69,8 @@
 
   <div class="sub-section">
     <div class="wide-image-container video">
-      <video src="{{ 'assets/images/exhibition/sunstroke_02_clip_vimeo.mp4' | relative_url }}" controls>
+      <video preload="metadata" controls>
+        <source src="{{ 'assets/images/exhibition/sunstroke_02_clip_vimeo.mp4' | relative_url }}" type="video/mp4">
       </video>
     </div>
   </div>
@@ -85,10 +86,10 @@
 
   <div class="sub-section">
     <div class="wide-image-container">
-      <img src="{{ 'assets/images/exhibition/view1.jpg' | relative_url }}" />
+      <img loading="lazy" src="{{ 'assets/images/exhibition/view1.jpg' | relative_url }}" />
     </div>
     <div class="wide-image-container">
-      <img src="{{ 'assets/images/exhibition/view2.jpg' | relative_url }}" />
+      <img loading="lazy" src="{{ 'assets/images/exhibition/view2.jpg' | relative_url }}" />
     </div>
   </div>
 
@@ -105,7 +106,7 @@
 
   <div class="sub-section">
     <div class="wide-image-container">
-      <img src="{{ 'assets/images/exhibition/photos.jpg' | relative_url }}" />
+      <img loading="lazy" src="{{ 'assets/images/exhibition/photos.jpg' | relative_url }}" />
     </div>
   </div>
 

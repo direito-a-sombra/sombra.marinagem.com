@@ -36,14 +36,15 @@
 
     <div class="sub-section-image">
       <div class="image-container">
-        <img src="{{ 'assets/images/headers/game.jpg' | relative_url }}"/>
+        <img loading="lazy" src="{{ 'assets/images/headers/game.jpg' | relative_url }}"/>
       </div>
     </div>
   </div>
 
   <div class="sub-section">
     <div class="wide-image-container video">
-      <video src="{{ 'assets/images/game/game_demo_00.mp4' | relative_url }}" controls>
+      <video preload="metadata" controls>
+        <source src="{{ 'assets/images/game/game_demo_00.mp4' | relative_url }}" type="video/mp4">
       </video>
     </div>
   </div>

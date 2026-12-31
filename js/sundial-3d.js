@@ -185,25 +185,20 @@ function update() {
     const bearing = (sp.azimuth_deg + 180) % 360; // azimute da sombra
     setShadow(L, bearing);    
   }
-}
-
-//////// Loop for camera/control updates
-function animate() {
-  requestAnimationFrame(animate);
-  controls.update();
   renderer.render(scene, camera);
 }
 
 //////// Events
+//////// camera/control updates
 window.addEventListener("resize", resize);
 [UI.date, UI.time, UI.pole].forEach(el => el.addEventListener("keydown", (evt) => evt.stopPropagation()));
 ["input", "change"].forEach(ev => { [UI.date, UI.time, UI.pole].forEach(el => el.addEventListener(ev, update)) });
+controls.addEventListener("change", update);
 
 //////// Init
 resize();
 resetCamera();
 update();
-animate();
 
 //////// Checks
 // (1) Three carregado
